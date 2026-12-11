@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "715910505294",
+    "project_id": "remindly-a9abd",
+    "storage_bucket": "remindly-a9abd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:715910505294:android:749fe7591c1f072aeab41f",
+        "android_client_info": {
+          "package_name": "com.example.remindly"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCFT4mqsNpcrOkhx7rWMp5icnIcgMiLrc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
